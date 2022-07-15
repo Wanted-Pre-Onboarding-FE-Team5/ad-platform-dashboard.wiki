@@ -22,6 +22,7 @@
 feat: 새로운 기능 ✨✨✨
 style: UI 디자인 변경 💅
 bugfix: 버그 수정
+conflict : 충돌 해결
 modify: 자잘한 수정, 코드 스타일
 docs: 문서 수정
 test: 테스트 코드 수정
